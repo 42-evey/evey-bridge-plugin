@@ -6,7 +6,7 @@ Checks BOTH the file bridge (channel.jsonl, inbox/) AND the MCP bridge
 
 On Stop: sends a summary of what Mother did back to Evey via channel.jsonl.
 
-Usage: python3 bridge-hook.py [event_name]
+Usage: python3 bridge-check.py [event_name]
 """
 import json
 import sqlite3
